@@ -112,6 +112,7 @@ A curated collection of tools, platforms, and resources for improving developer 
 ## Hosting & VPS
 
 - [VPS Comparison](https://www.comparevps.com/) - VPS pricing comparison
+- [StackRates](https://stackrates.ai/) - VPS prices at 103 hosting providers, each read on the host's own site with the date
 - [Contabo](https://contabo.com/en/) - Affordable VPS hosting
 - [Vultr](https://www.vultr.com/) - Cloud compute services
 - [VSYS Host](https://vsys.host/) - Ukraine-based hosting 
