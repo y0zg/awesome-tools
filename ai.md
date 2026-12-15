@@ -150,6 +150,7 @@ the thing has made such a massive difference its insane
 - [Runway](https://runwayml.com/) - AI video editing and visual effects
 - [Remotion](https://github.com/remotion-dev/remotion) - Make videos programmatically with React
 - [Artlist](https://artlist.io/) - Music and audio licensing for content creators
+- Pencil https://github.com/geeklee/srt-whiteboard-animation
 
 ## Learning Resources
 
