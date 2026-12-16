@@ -31,6 +31,9 @@ the thing has made such a massive difference its insane
 - https://github.com/block/buzz Platform for agents and humans
 - Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. https://github.com/snarktank/ralph
 
+### Agent status
+- https://github.com/wxtsky/CodeIsland
+  
 ### Bring your own browser
 - https://github.com/kxdds/WebBridge
 - https://github.com/wxtsky/byob
