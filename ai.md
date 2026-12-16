@@ -31,6 +31,13 @@ the thing has made such a massive difference its insane
 - https://github.com/block/buzz Platform for agents and humans
 - Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. https://github.com/snarktank/ralph
 
+### Bring your own browser
+- https://github.com/kxdds/WebBridge
+- https://github.com/wxtsky/byob
+- https://pypi.org/project/browser-agent-bridge/
+- https://recca0120.github.io/en/2026/04/07/bb-browser-your-browser-is-the-api/
+
+
 ## Local AI
 - https://github.com/nicepkg/ctxport - copy Copy AI conversations as clean Markdown Context Bundles
 - [Ollama](https://github.com/ollama/ollama) - Run large language models locally
