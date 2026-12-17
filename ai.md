@@ -158,6 +158,7 @@ the thing has made such a massive difference its insane
 - [Midjourney](https://www.midjourney.com/) - Generate images using AI
 - [Canva AI](https://www.canva.com/ai-image-generator/) - Design tools powered by AI
 - [Runway](https://runwayml.com/) - AI video editing and visual effects
+- [SpokesX](https://www.spokesx.com) - AI spokesperson and product video workspace with 11 free no-login browser video planning calculators
 - [Remotion](https://github.com/remotion-dev/remotion) - Make videos programmatically with React
 - [Artlist](https://artlist.io/) - Music and audio licensing for content creators
 - Pencil https://github.com/geeklee/srt-whiteboard-animation
