@@ -32,6 +32,7 @@
 - [URLScan](https://urlscan.io) - URL and website scanner
 - [SOCRadar](https://socradar.io) - Extended threat intelligence
 - [HudsonRock](https://hudsonrock.com) - Cybercrime intelligence
+- [Dark Radar](https://investigation.darkradar.com/investigate) - Infostealer leak search
 
 ## Attack Surface
 
